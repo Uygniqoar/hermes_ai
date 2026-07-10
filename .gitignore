@@ -110,3 +110,15 @@ experiments/*
 
 # Editor swap/save files
 *.save
+
+# === Local-only project docs and external strategy source ===
+docs/项目开发文档/
+量化/
+
+# === Local runtime/bootstrap artifacts ===
+.python312.zip
+.python312/
+.venv_install.log
+
+# === Local generated V7 outputs ===
+data/processed/v7/
